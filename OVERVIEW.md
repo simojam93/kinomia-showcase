@@ -23,9 +23,9 @@ The screens, devices, numbers and architecture behind kinomia. The story of the 
 
 | Device or service | How it reaches kinomia | Status |
 |---|---|---|
-| Garmin Enduro 2 and other Garmin watches | Through Apple Health from Garmin Connect, and from a Garmin Connect account export for older history | In daily use |
-| Garmin Edge 540 | Directly over Bluetooth (Direct mode) | Built, not yet tested on the hardware |
-| Amazfit Helio Strap | Through Apple Health from Zepp; directly over Bluetooth | Apple Health in daily use; Direct mode built, not yet tested |
+| Garmin Enduro 2 and other Garmin watches | Directly over Bluetooth; also through Apple Health, and from a Garmin Connect account export for older history | In daily use |
+| Garmin Edge 540 | Directly over Bluetooth (Direct mode); the ride's own file wins for that ride | In daily use |
+| Amazfit Helio Strap | Directly over Bluetooth; also through Apple Health from Zepp | In daily use |
 | Whoop | Through Apple Health and from a Whoop export; directly over Bluetooth | Built |
 | iPhone | Apple Health | In daily use |
 | Strava | Maps for your workouts; sending activities to Strava | Maps in daily use |
@@ -75,7 +75,6 @@ Shared test files (a "golden day" with known answers) pin the iPhone and the ser
 
 kinomia runs on my own iPhone every day with a Garmin Enduro 2, a Garmin Edge 540 and an Amazfit Helio Strap.
 
-1. Test Direct mode on the Garmin Edge 540, so kinomia reads the Garmin without waiting for Garmin Connect.
-2. Ship a first launch that asks for your goals and the Apple Health permissions.
+1. Ship a first launch that asks for your goals and the Apple Health permissions.
 
 Copyright 2026 Simone Lovera. All rights reserved.

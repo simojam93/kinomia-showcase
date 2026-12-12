@@ -7,9 +7,9 @@ One app for every wearable you own. Three numbers each morning (Ready, Load, Sle
 | | |
 |---|---|
 | Role | Product, design and build, alone |
-| Time | 7 weeks, October and November 2026, as a side project next to my full time job at Forte AI |
+| Time | 4 October to 10 December 2026, as a side project next to my full time job at Forte AI |
 | Built with | SwiftUI, TypeScript, coding agents (Claude Code) |
-| Status | In daily use on my iPhone. Code private, screenshots on made up data |
+| Status | In daily use on my iPhone. Code private. The screens on top are my own data on 12 December; the history below is on made up data |
 
 Devices, how the numbers work and the architecture: [OVERVIEW.md](OVERVIEW.md).
 
@@ -67,7 +67,7 @@ You holds your account, your devices and the settings.
 
 ![You on five dates](design/evolution-you.png)
 
-It took the layout of the iPhone's own Settings, then lost its coloured tiles, and now opens from the header on every tab.
+It took the layout of the iPhone's own Settings, then lost its coloured tiles. On 22 November it moved into the header, and since 2 December it's a fifth tab at the bottom right.
 
 ### What changed and why
 
@@ -83,7 +83,9 @@ It took the layout of the iPhone's own Settings, then lost its coloured tiles, a
 
 ## How it was built
 
-kinomia is a side project, built in the time left around my full time job as chief product officer at Forte AI, so the seven weeks are longer than the same work would take full time. Every decision here is mine. Coding agents wrote the code from my specs, and I reviewed what shipped: about 1,000 commits, 41 merged pull requests and 119,000 lines of Swift, TypeScript and SQL, with 274 test files.
+kinomia is a side project, built in the time left around my full time job as chief product officer at Forte AI, so ten weeks of it are longer than the same work would take full time. Every decision here is mine. Coding agents wrote the code from my specs, and I reviewed what shipped: by 10 December, 1,883 commits, 47 merged pull requests, about 190,000 lines of code (mostly Swift and TypeScript) and 4,050 tests.
+
+Every view, before and after, with the decision behind it: [simonelovera.com/products/kinomia](https://simonelovera.com/products/kinomia).
 
 kinomia shows numbers for training and recovery. It isn't a medical device.
 
